@@ -1,0 +1,8 @@
+*Arama işlemi
+*e-posta format kontrol
+*resim alanı zorunlu değil,resim seçilmezse avatar konulacak
+*ekleme yaparken aynı telefon ve eposta kontrolü yapılacak
+*grup adi ekleme aynı grup adı olmayacak
+*formlar arası geçiş
+*silme işleminde onay alınacak messagebox ile
+*ana formda tabindex ayarı yapılacak
